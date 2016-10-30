@@ -11,3 +11,6 @@ Comprende la seguridad eléctrica donde se ensayan y miden la resistencia de ais
 Le aplicará cuando el producto o equipo se alimente de la red eléctrica de baja tensión. Dentro de esta directiva, para la compatibilidad Electromagnética se miden y ensayan las emisiones o perturbaciones EMI, conducidas y/o radiadas. También se tienen en cuenta los materiales y el entorno de trabajo las que le sean de aplicación
 * Para transmisores y receptores de Radio, aplica la norma de radiocomunicación aplicable por sus características y funcionamiento.
 * Para telefonía movil aplica la norma de telefonía móvil aplicable por sus caracteristicas y funcionamiento.
+Fuentes de información
+* [Wikipedia](https://es.wikipedia.org/wiki/Marca_CE)
+* [Pagina oficial de marcado](http://ec.europa.eu/growth/single-market/ce-marking/in-your-country_en#spain)
