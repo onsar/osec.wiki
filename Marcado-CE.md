@@ -8,7 +8,6 @@ Seguridad:
 # Seguridad de los productos.
 Comprende la seguridad eléctrica donde se ensayan y miden la resistencia de aislamiento, la rigidez dieléctrica, las sobretensiones transitorias, la corriente de fugas, y la equipotencialidad de la tierra.
 ## Directiva de Baja tensión:
-Le aplicará cuando el producto o equipo se alimente de la red eléctrica de baja tensión.
-Compatibilidad Electromagnética Se miden y ensayan las emisiones o perturbaciones EMI, conducidas y/o radiadas. Ademas según los materiales y el entorno de trabajo las que le sean de aplicación
+Le aplicará cuando el producto o equipo se alimente de la red eléctrica de baja tensión. Dentro de esta directiva, para la compatibilidad Electromagnética se miden y ensayan las emisiones o perturbaciones EMI, conducidas y/o radiadas. También se tienen en cuenta los materiales y el entorno de trabajo las que le sean de aplicación
 * Para transmisores y receptores de Radio, aplica la norma de radiocomunicación aplicable por sus características y funcionamiento.
 * Para telefonía movil aplica la norma de telefonía móvil aplicable por sus caracteristicas y funcionamiento.
