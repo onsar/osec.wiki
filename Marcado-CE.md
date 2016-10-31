@@ -15,3 +15,4 @@ Le aplicará cuando el producto o equipo se alimente de la red eléctrica de baj
 # Fuentes de información
 * [Wikipedia](https://es.wikipedia.org/wiki/Marca_CE)
 * [Pagina oficial de marcado](http://ec.europa.eu/growth/single-market/ce-marking/in-your-country_en#spain)
+* [¿Que directiva aplica a mi producto?](http://www.marcado-ce.com/que-directiva-aplica-a-mi-producto.html)
