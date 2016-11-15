@@ -10,4 +10,7 @@ No es necesario adaptar la entrada analógica aunque si necesitamos protección 
 * El circuito de sobretensión lo formarían un cener y una resistencia. 
     * Zener: 1N4733A is a 5.1 V, 1 W
     * Resistencia: 1K
-    * Fuentes: web:[stackexchange](http://arduino.stackexchange.com/questions/13126/best-way-to-protect-a-digital-or-analog-input-from-12volts)
+    * Fuente: [stackexchange](http://arduino.stackexchange.com/questions/13126/best-way-to-protect-a-digital-or-analog-input-from-12volts)
+Es necesario prevenir el ciruito de ruidos de radifrecuencia y wifi.
+* En diferentes foros se aconseja incluir condensadores de 100nF en las entradas analógicas
+* Fuente: [stackexchange](http://electronics.stackexchange.com/questions/68817/sensor-decoupling-and-noise-reduction)
