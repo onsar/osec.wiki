@@ -7,7 +7,7 @@ Las condiciones de trabajo del sensor son:
 No es necesario adaptar la entrada analógica aunque si necesitamos protección contra sobretensión en caso de que el sensor por avería o sobrepresión nos diera mas de 5 voltios.
 * La precisión de la medida, según catálogo:	0,5 % (0,05 bar, 0,05 V)
 * La precisión del arduino sobre 5 voltios (entrada analógica) : 0,05 V (1024 medias sobre 5V)
-* El circuito de sobretensión lo formarían un cener y una resistencia. 
+* El circuito de sobretensión lo formarían un Zener y una resistencia. 
     * Zener: 1N4733A is a 5.1 V, 1 W
     * Resistencia: 1K
     * Fuente: [stackexchange](http://arduino.stackexchange.com/questions/13126/best-way-to-protect-a-digital-or-analog-input-from-12volts)
