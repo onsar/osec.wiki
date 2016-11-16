@@ -16,3 +16,5 @@ Es necesario prevenir el ciruito de ruidos de radifrecuencia y wifi.
 * En diferentes foros se aconseja incluir condensadores de 100nF en las entradas analógicas
     * Este condensador presenta una impedancia de 400 x 10exp-6 ohmios a las frecuencas wifi
 * Fuente: [stackexchange](http://electronics.stackexchange.com/questions/68817/sensor-decoupling-and-noise-reduction)
+
+En necesario incluir una resistencia a desde GND a las entradas analógicas para que den cero cuando no tengamos nada conectado. Para que no les afecte las tensiones residuales
