@@ -15,7 +15,7 @@
 * Un circuito impreso ampliamente utilizado y barato es el LM324. Este circuito nos podría valer para todas las entradas analógicas
 
 
-# Circuito ppara probar LEN HAS 100S
+# Circuito para probar LEN HAS 100S
 
 La alimentación del sensor se hara por medio de: MEJ1D0515SC
 * Convertidor dc - dc aislado, Salida ±15V, ±33mA
