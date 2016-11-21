@@ -18,3 +18,5 @@
 
 
 [Circuito para pruebas](https://github.com/onsar/osec/blob/master/images/analogic_circuit_test.png).
+
+![circuito para pruebas](https://github.com/onsar/osec/blob/master/images/analogic_circuit_test.png)
