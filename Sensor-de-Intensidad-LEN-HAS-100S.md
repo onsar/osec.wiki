@@ -17,6 +17,6 @@
 * Un circuito impreso ampliamente utilizado y barato es el LM324. Este circuito nos podría valer para todas las entradas analógicas
 
 
-[Circuito para pruebas](https://github.com/onsar/osec/blob/master/images/analogic_circuit_test.png).
+# Circuito ppara probar LEN HAS 100S
 
 ![circuito para pruebas](https://github.com/onsar/osec/blob/master/images/analogic_circuit_test.png)
