@@ -8,10 +8,9 @@
 * El voltaje puede ser negativo si la intensidad de la corriente cambia
 
 # Consideraciones de diseño
-* Arduino solo mide tensiones positivas por lo tanto se debe sumar 4V al la salida
-* El circuito mínimo necesario es un operacional configurado como sumador que sume 4 voltios
+* Arduino solo mide tensiones positivas por lo tanto se debe sumar 4V al la salida o proteger contra el cambio de polaridad de la tensión.
+* El circuito mínimo necesario es un operacional configurado para medir 4 voltios
 * INA122 es un circuito ideal para estas funcionalidades pero es un poco caro
-* Para el sumador la tensión, la tensión de referencia debería ser ajustable por lo que hay que utilizar un divisor de tensión con un potenciómetro.
 * Un circuito impreso ampliamente utilizado y barato es el LM324. Este circuito nos podría valer para todas las entradas analógicas
 
 
