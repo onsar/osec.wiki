@@ -23,6 +23,8 @@ La alimentación del sensor se hara por medio de: MEJ1D0515SC
 El cirucito es un amplicicador no inversor por dos razones:
 * Proporcionar alta impedancia de entrada (El sensor necesita >10K)
 * Posibilitar el amento del rango (cambiando resistencias) que ha de ajustase lo mas cercano a los 5 voltios de entrada de Arduino.
+
+Protecciones:
 * Como la tensión es de 15 voltios debemos proteger el circuito con un cener.
 * La entrada se hará con un cable por lo que es necesario protegerlo contra ruidos.
 
