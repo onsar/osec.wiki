@@ -5,6 +5,7 @@
 
      > MEJ1D0515SC: Convertidor dc - dc aislado, Salida ±15V, ±33mA
 
+* Current consumption ± 15 mA
 * La salida es proporcional a la intensidad y va hasta 4 voltios para 300 Amperios
 * El voltaje puede ser negativo si la intensidad de la corriente cambia
 
