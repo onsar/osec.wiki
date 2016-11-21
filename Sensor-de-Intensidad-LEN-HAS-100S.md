@@ -3,6 +3,8 @@
 
      >   Operating at ± 12 V ≤ VC < ± 15 V will reduce the measuring range
 
+     > Convertidor dc - dc aislado, Salida ±15V, ±33mA, 5%, 1.2%
+
 * La salida es proporcional a la intensidad y va hasta 4 voltios para 300 Amperios
 * El voltaje puede ser negativo si la intensidad de la corriente cambia
 
