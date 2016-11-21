@@ -16,3 +16,5 @@
 * Para el sumador la tensión, la tensión de referencia debería ser ajustable por lo que hay que utilizar un divisor de tensión con un potenciómetro.
 * Un circuito impreso ampliamente utilizado y barato es el LM324. Este circuito nos podría valer para todas las entradas analógicas
 
+
+[Circuito para pruebas](https://github.com/analogic_circuit_test.png).
