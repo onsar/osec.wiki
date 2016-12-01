@@ -13,5 +13,6 @@
 
 # Bugs
 * He observado que cuando cambia el dev/ttyACM y se conecta adecuadamente el Arduino se reinicia
-* Si no se ha cerrado la correctamente la conexión y el servidor esta esperando y el sistema no termina de funcionar. 
+* Si no se ha cerrado la correctamente la conexión y el servidor esta esperando y el sistema no termina de funcionar.
+
     --> Es necesario que el Servidor tenga una temporización para que libere la conexón y espere una nueva de Arduino.
