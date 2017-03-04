@@ -20,6 +20,6 @@ Los pasos a seguir en la actualización del firmware de un 8266 son:
 
 5 Ejecutar el script esptool desde un terminal
 * ./esptool.py --port /dev/ttyUSB1 --baud 115200 write_flash 0x000000 ESP8266_AT_V00180902_04.bin
-* Para eso necesitais el script de python: esptool.py, el firmware: ESP8266_AT_V00180902_04.bin y conocer el puerto USB de vuestro ordenador desde donde meteremos el firmware.
+* Para eso necesitais el script de python: esptool.py, el firmware: ESP8266_AT_V00180902_04.bin y conocer el puerto USB de vuestro ordenador desde donde meteremos el firmware (dmesg es un comando util).
 
 6 Comprobar que en el terminal la carga de sw ha llegado al 100%
