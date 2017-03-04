@@ -9,7 +9,7 @@ Los pasos a seguir en la actualización del firmware de un 8266 son:
 * GND ESP a GND Conversor
 * VCC ESP a VCC Conversor
 * GPIO0 a GND
-* CH_PD conectada al voltaje a través de una resistencia de 2K2
+* CH_PD conectada al VCC a través de una resistencia de 2K2
 
 2 Conectar los datos entre el USB y el ESP
 * UTXD a el RX del Arduino (pin0)
