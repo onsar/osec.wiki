@@ -1,10 +1,13 @@
 ### Precauciones
-No todos los conversores USB a serie funcionan. 
+* No todos los conversores USB a serie funcionan. Si tienes uno del que dudas mejor preguntale a Pablo
+* Tienes todo el sw que necesitas en: osec/herramientas/actualizar_fw_esp/
 
 ### Pasos a seguir
 Los pasos a seguir en la actualización del firmware de un 8266 son:
 
 1 Conexiones iniciales
+* GND ESP a GND Conversor
+* VCC ESP a VCC Conversor
 * GPIO0 a GND
 * CH_PD conectada al voltaje a través de una resistencia de 2K2
 
