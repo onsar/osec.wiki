@@ -12,6 +12,18 @@
 
     --> El sistema de transmisión se ha recuperado perfectamente
 
+* Los niveles de señal de wifi adecuados para el funcinamiento son: 
+** en el portatil conectado al arduino
+** -53 ok
+** -67 ok
+** -76 ok
+** -75 NOok
+** -76 ok
+** -77 Nook
+** -78 Nook,ok
+** -79 NOok, ok
+** -82 NOok
+
 # Bugs
 * He observado que cuando cambia el dev/ttyACM y se conecta adecuadamente el Arduino se reinicia
 * Si no se ha cerrado la correctamente la conexión el servidor esta esperando y el sistema no termina de funcionar.
