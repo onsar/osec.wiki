@@ -1,3 +1,5 @@
+Estos pasos están probados con la versión de la máquina virtual debian_1_2.ova sobre Oracle VM VirtualBox. El primer paso es importar la máquina virtual indicada a VirtualBox y lanzarla.
+
 En la maquina de Degian
 * usr: pandora pass:pandora
 
